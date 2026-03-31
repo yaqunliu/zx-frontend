@@ -1,0 +1,19 @@
+<!--pages/webview/webview.wxml-->
+<view class="webview-container">
+  <view class="webview-background"></view>
+  <!-- 加载中状态 -->
+  <view class="loading-container" wx:if="{{loading}}">
+    <view class="loading-content">
+      <view class="loading-spinner"></view>
+      <text class="loading-text">加载中...</text>
+    </view>
+  </view>
+
+  <!-- WebView 组件：仅在已经登录（拿到 token）后才展示 -->
+  <web-view
+    src="{{webviewUrl}}" 
+    bindmessage="handleMessage"
+    bindload="handleLoad"
+    binderror="handleError">
+  </web-view>
+</view>

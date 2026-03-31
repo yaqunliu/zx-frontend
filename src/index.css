@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-size: 16px;
+  --primary-blue: #2e7cf6;
+  --primary-blue-light: #4a90ff;
+  --primary-blue-dark: #1e5fcc;
+  --secondary-orange: #ffa726;
+  --secondary-orange-light: #ffb74d;
+  --background: #f0f4f8;
+  --background-gradient-start: #3b82f6;
+  --background-gradient-end: #93c5fd;
+  --foreground: #1e293b;
+  --card: #ffffff;
+  --card-foreground: #1e293b;
+  --card-border: rgba(148, 163, 184, 0.15);
+  --popover: #ffffff;
+  --popover-foreground: #1e293b;
+  --primary: #2e7cf6;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #1e293b;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #e0f2fe;
+  --accent-foreground: #0c4a6e;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 163, 184, 0.2);
+  --input: rgba(148, 163, 184, 0.2);
+  --input-background: #ffffff;
+  --switch-background: #cbd5e1;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #2e7cf6;
+  --chart-1: #2e7cf6;
+  --chart-2: #10b981;
+  --chart-3: #f59e0b;
+  --chart-4: #8b5cf6;
+  --chart-5: #ec4899;
+  --radius: 0.75rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1e293b;
+  --sidebar-primary: #2e7cf6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #1e293b;
+  --sidebar-border: rgba(148, 163, 184, 0.2);
+  --sidebar-ring: #2e7cf6;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/**
+ * 如果页面里有 input/textarea，请放行：不然输入框文本不正常
+ */
+input,
+textarea {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  -webkit-touch-callout: default !important;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  touch-action: pan-y;
+}
+
+/* ============================================
+   文本类标签的 user-select 控制
+   区分 PC 端和 H5 端（移动端）
+   ============================================ */
+
+/* PC 端：允许文本选择（hover: hover 表示有鼠标悬停能力） */
+@media (hover: hover) and (pointer: fine) {
+  /* PC 端不限制文本选择，保持默认行为 */
+}
+
+/* H5 端（移动端）：禁止文本选择（hover: none 表示触摸设备） */
+@media (hover: none) and (pointer: coarse) {
+  /* 块级文本元素 */
+  div,
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  article,
+  section,
+  aside,
+  header,
+  footer,
+  main,
+  nav,
+  blockquote,
+  pre,
+  address,
+  figcaption,
+  li,
+  dt,
+  dd,
+  /* 行内文本元素 */
+  span,
+  a,
+  em,
+  strong,
+  i,
+  b,
+  u,
+  s,
+  mark,
+  small,
+  sub,
+  sup,
+  code,
+  kbd,
+  samp,
+  var,
+  abbr,
+  cite,
+  q,
+  time,
+  dfn,
+  /* 表格元素 */
+  td,
+  th,
+  caption,
+  /* 表单标签 */
+  label,
+  legend,
+  summary {
+    /* 阻止移动端长按菜单和默认文本选择 */
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* button 标签特殊处理：保持可点击，但禁止文本选择 */
+  button {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}

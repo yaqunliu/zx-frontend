@@ -1,0 +1,146 @@
+/* pages/webview/webview.wxss */
+page {
+  height: 100vh;
+  width: 100%;
+  background-color: #fff;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.webview-container {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+  background-color: #fff;
+  overflow: hidden;
+  /* 确保没有边框 */
+  /* border: 5px solid red !important; 调试用边框去掉 */
+  box-sizing: border-box;
+}
+
+web-view {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+  /* 移除可能的默认样式 */
+  background-color: transparent;
+}
+
+.loading-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #3B82F6 0%, #93C5FD 100%);
+  z-index: 999;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.loading-spinner {
+  width: 80rpx;
+  height: 80rpx;
+  border: 6rpx solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  color: #ffffff;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+/* 未登录时的小程序原生登录区域样式 */
+.native-login-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48rpx;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.native-login-card {
+  width: 100%;
+  max-width: 640rpx;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 32rpx;
+  padding: 40rpx 32rpx 48rpx;
+  box-shadow: 0 24rpx 60rpx rgba(15, 23, 42, 0.35);
+  box-sizing: border-box;
+}
+
+.native-login-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #0f172a;
+  text-align: center;
+}
+
+.native-login-subtitle {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #64748b;
+  text-align: center;
+}
+
+.native-login-desc {
+  margin-top: 32rpx;
+  font-size: 24rpx;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.phone-auth-btn {
+  margin-top: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80rpx;
+  width: 100rpx;
+  text-align: center;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 28rpx;
+  border-radius: 999rpx;
+  border: none;
+  box-shadow: 0 16rpx 40rpx rgba(37, 99, 235, 0.5);
+}
+
+.phone-auth-btn:active {
+  background: #1d4ed8;
+}

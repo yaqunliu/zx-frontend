@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "智能研报助手",
+  "navigationBarBackgroundColor": "#3b82f6",
+  "navigationBarTextStyle": "white",
+  "enablePullDownRefresh": false,
+  "disableScroll": true
+}

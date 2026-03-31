@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "PDF下载",
+  "navigationBarBackgroundColor": "#3b82f6",
+  "navigationBarTextStyle": "white",
+  "enablePullDownRefresh": false,
+  "disableScroll": true
+}

@@ -1,0 +1,22 @@
+<!--pages/download/index.wxml-->
+<view class="container">
+  <view class="content">
+    <view class="icon-wrapper">
+      <view class="icon {{status === 'success' ? 'success' : status === 'error' ? 'error' : 'loading'}}">
+        <text wx:if="{{status === 'loading'}}" class="loading-icon">⏳</text>
+        <text wx:elif="{{status === 'success'}}" class="success-icon">✓</text>
+        <text wx:elif="{{status === 'error'}}" class="error-icon">✗</text>
+      </view>
+    </view>
+    
+    <view class="message">{{message}}</view>
+    
+    <view wx:if="{{status === 'loading'}}" class="loading-tips">
+      <text>请稍候，正在处理中...</text>
+    </view>
+  </view>
+  
+  <view class="footer">
+    <button class="back-btn" bindtap="onBackTap">返回</button>
+  </view>
+</view>
